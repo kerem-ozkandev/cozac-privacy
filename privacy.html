@@ -29,10 +29,11 @@
 
     <h2>3. Optional weekly leaderboard</h2>
     <p>You can join the weekly leaderboard by choosing a nickname. If you join, we store a random device identifier generated on your device, your nickname, your exam type, and your weekly points and correct-answer count. We do not ask for an account, email address, password, phone number, contacts, location, or advertising identifier. We use this data only to show the weekly ranking.</p>
-    <p>The leaderboard runs on Cloudflare Workers with a Cloudflare D1 database. Cloudflare processes the data on our behalf and may store it outside Turkey. Scores are submitted only after you join by setting a nickname. You can leave at any time from the leaderboard screen with “Sıralamadan ayrıl”; this deletes your nickname, all weekly scores, and question reports linked to your device identifier.</p>
+    <p>The leaderboard runs on Cloudflare Workers with a Cloudflare D1 database. Cloudflare processes the data on our behalf and may store it outside Turkey. Scores are submitted only after you join by setting a nickname. You can leave at any time from the leaderboard screen with “Sıralamadan ayrıl”; this deletes your nickname, all weekly scores, question reports, blocks, and user reports linked to your device identifier.</p>
 
-    <h2>4. Question reports</h2>
-    <p>If you report a mistake in a question, we store the question identifier, the reason you selected, and your device identifier. We use this only to review and fix the question bank. Reports are deleted when you leave the leaderboard or when you ask us to delete them.</p>
+    <h2>4. Question reports and user moderation</h2>
+    <p>If you report a mistake in a question, we store the question identifier, the reason you selected, and your device identifier. We use this only to review and fix the question bank.</p>
+    <p>If you report or block another leaderboard user, we store a random public identifier for that user, your device identifier, and the reason you selected. We use reports to review nicknames and blocks to hide that user from your leaderboard. We do not receive or show other users' device identifiers. Reports and blocks are deleted when you leave the leaderboard or when you ask us to delete them.</p>
 
     <h2>5. Question bank</h2>
     <p>The app downloads questions from our server. The request includes the exam type and the number of questions requested. Cloudflare also processes standard technical data such as your IP address and the time of the request to deliver the response. We do not link this to an account. Downloaded questions are cached on your device for offline use.</p>
@@ -105,7 +106,7 @@
     <h2>13. İletişim</h2>
     <p>Geliştirici: Kerem Ozkan<br />E-posta: <a href="mailto:kerem.ozkn@icloud.com?subject=%C3%87%C3%B6zA%C3%A7%20Gizlilik">kerem.ozkn@icloud.com</a></p>
   </article>
-  <footer>© 2026 Kerem Ozkan · <a href="index.html">ÇözAç</a> · <a href="support.html">Support / Destek</a></footer>
+  <footer>© 2026 Kerem Ozkan · <a href="index.html">ÇözAç</a> · <a href="terms.html">Terms / Koşullar</a> · <a href="support.html">Support / Destek</a></footer>
 </main>
 <script src="lang.js"></script>
 </body>
